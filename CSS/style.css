@@ -1,0 +1,268 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600;700&family=Limelight&display=swap');
+
+@keyframes flashGreen {
+  50%   { background-color: hsla(120, 100%, 55%, 0.361); }
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-image: url(../img/superficie-escura-com-espaco-em-branco-e-fast-food-menu.jpg);
+    background-size: cover;
+    background-attachment: fixed; /* <- trava o fundo */
+    background-repeat: no-repeat;
+    background-position: center;
+    min-height: 100vh;
+}
+
+.ibm-plex-mono-regular {
+  font-family: "IBM Plex Mono", monospace;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.ibm-plex-mono-medium {
+  font-family: "IBM Plex Mono", monospace;
+  font-weight: 500;
+  font-style: normal;
+}
+
+.ibm-plex-mono-semibold {
+  font-family: "IBM Plex Mono", monospace;
+  font-weight: 600;
+  font-style: normal;
+}
+
+.ibm-plex-mono-bold {
+  font-family: "IBM Plex Mono", monospace;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.tela {
+    display: none; 
+}
+
+.tela.ativa {
+    display: block; 
+}
+
+#Home{
+    header {
+        display: flex;
+        align-items: center;
+        background-color: #ff6347;
+        color: white;
+        padding: 1px 0;
+    }
+
+    header h2 {
+        font-size: 2rem;
+        margin-left: 3rem;
+        margin-bottom: 1rem;
+        margin-top: 1rem;
+        max-width: fit-content;
+        font-family: 'Limelight', cursive;
+    }
+
+    nav{
+        display: flex;
+        max-width: fit-content;
+        max-height: fit-content;
+        margin-left: auto;
+        margin-right: 8rem;
+        margin-bottom: 0;
+    }
+
+    nav ul {
+        display: flex;
+        gap: 5rem;
+        margin: 0;
+        padding: 0;
+        list-style: none;
+    }
+
+    nav ul li button {
+        background-color: #e64c31;
+        color: white;
+        border: #ff846f solid 2px;
+        border-radius: 10px;
+        padding: 0.1rem 1rem;
+        cursor: pointer;
+        font-size: 0.8rem;
+    }
+
+    main {
+        padding: 2rem;
+    }
+
+    main h1 {
+        font-size: 3.2rem;
+        font-family: 'Limelight', cursive;
+        font-weight: bold;
+        color: #f45f44;
+    }
+
+    .p1{
+        font-size: 2.2rem;
+        color: white;
+        margin-bottom: 4rem;
+    }
+
+    .p2{
+        font-size: 1.4rem;
+        color: white;
+        margin-bottom: 0.5rem;
+        max-width: 50rem;
+    }
+
+    .p3{
+        font-size: 1.4rem;
+        color: white;
+        margin: 0;
+        max-width: 50rem;
+    }
+
+    footer {
+        text-align: right;
+        color: white;
+        position: fixed;
+        bottom: 0;
+        width: 100%;
+    } 
+
+    footer p {
+        padding-left: 0.5rem;
+        font-size: smaller;
+    }
+}
+
+#cardapio{
+    header {
+        display: flex;
+        align-items: center;
+        background-color: #ff6347;
+        color: white;
+        padding: 1px 0;
+    }
+
+    header h2 {
+        font-size: 2rem;
+        margin-left: 3rem;
+        margin-bottom: 1rem;
+        margin-top: 1rem;
+        max-width: fit-content;
+        font-family: 'Limelight', cursive;
+    }
+
+    nav{
+        display: flex;
+        max-width: fit-content;
+        max-height: fit-content;
+        margin-left: auto;
+        margin-right: 8rem;
+        margin-bottom: 0;
+    }
+
+    nav ul {
+        display: flex;
+        gap: 5rem;
+        margin: 0;
+        padding: 0;
+        list-style: none;
+    }
+
+    nav ul li button {
+        background-color: #e64c31;
+        color: white;
+        border: #ff846f solid 2px;
+        border-radius: 10px;
+        padding: 0.1rem 1rem;
+        cursor: pointer;
+        font-size: 0.8rem;
+    }
+
+    main {
+        padding: 2rem;
+    }
+
+    main h1 {
+        font-size: 3.2rem;
+        font-family: 'Limelight', cursive;
+        font-weight: bold;
+        color: #f45f44;
+    }
+
+    main p{
+        font-size: 2rem;
+        color: white;
+        margin-bottom: 2rem;
+    }
+
+    .lista {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 10px;
+        max-width: 27rem;
+    }
+
+    .item {
+        padding: 10px;
+        border: 2px solid #ccc;
+        border-radius: 8px;
+        cursor: pointer;
+        transition: 0.2s;
+        width: 11rem;
+        height: 12.5rem;
+        color: #ffffff;
+    }
+
+    
+
+    .item img {
+        width: 220px;
+        height: 220px;
+        object-fit: cover;
+        border-radius: 6px;
+    }
+
+    .qtd {
+        background: #ff6347;
+        color: white;
+        padding: 3px 8px;
+        border-radius: 6px;
+    }
+
+    .flash {
+        animation: flashGreen 0.5s ease;
+    }
+
+    #limpar {
+        padding: 10px 20px;
+        border: none;
+        background: #ff4c4c;
+        color: white;
+        border-radius: 8px;
+        cursor: pointer;
+        font-size: 16px;
+    }
+
+    #limpar:hover {
+        background: #e63e3e;
+    }
+
+    footer {
+        text-align: right;
+        color: white;
+        position: fixed;
+        bottom: 0;
+        width: 100%;
+    } 
+
+    footer p {
+        padding-left: 0.5rem;
+        font-size: smaller;
+    }
+}

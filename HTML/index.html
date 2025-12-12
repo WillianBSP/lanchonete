@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lanchonete</title>
+    <link rel="stylesheet" href="../CSS/style.css">
+</head>
+<body>
+    <div id="Home" class="tela ativa">
+        <header>
+            <h2>Lanchonete</h2>
+            <nav>
+                <ul>
+                    <li><button onclick="mostrarTela('Home')">Home</button></li>
+                    <li><button onclick="mostrarTela('cardapio')">Cardápio</button></li>
+                </ul>
+            </nav>
+        </header> 
+        <main>
+            <h1>Bem-vindo à nossa Lanchonete!</h1>
+            <p class="p1">Aqui você encontra os melhores lanches da cidade. </p>
+            <p class="p2">Venha desfrutar de sabores incríveis, ingredientes frescos e um atendimento de qualidade.</p>
+            <p class="p3">Nossa lanchonete oferece uma variedade de opções deliciosas para satisfazer seu paladar.</p>
+        </main>
+        <footer>
+            <p>&copy; 2025 Lanchonete. Todos os direitos reservados ao Willian.</p>
+        </footer>
+    </div>
+
+    <div id="cardapio" class="tela">
+        <header>
+            <h2>Lanchonete</h2>
+            <nav>
+                <ul>
+                    <li><button onclick="mostrarTela('Home')">Home</button></li>
+                    <li><button onclick="mostrarTela('cardapio')">Cardápio</button></li>
+                </ul>
+            </nav>
+        </header> 
+        <main>
+            <h1>Escolha sua comida</h1> 
+            <p>Lanches</p>
+            <div class="lista">
+                <div class="item" data-qtd="0" onclick="selecionar(this)" data-preco="15"><img src="..\img\download (3).jpeg" alt=""><br>X-tudo R$15,00 <span class="qtd">0</span></div>
+                <div class="item" data-qtd="0" onclick="selecionar(this)" data-preco="10"><img src="..\img\download (4).jpeg" alt=""><br>X-salada R$10,00<span class="qtd">0</span></div>
+                <div class="item" data-qtd="0" onclick="selecionar(this)" data-preco="12"><img src="..\img\download (5).jpeg" alt=""><br>X-egg R$12,00<span class="qtd">0</span></div>
+                <div class="item" data-qtd="0" onclick="selecionar(this)" data-preco="8"><img src="..\img\download (6).jpeg" alt=""><br>Bauru R$8,00<span class="qtd">0</span></div>
+            </div>
+            <p>Bebidas</p>
+            <div class="lista">
+                <div class="item" data-qtd="0" onclick="selecionar(this)" data-preco="9"><img src="..\img\download (7).jpeg" alt="">Coca-cola R$9,00<span class="qtd">0</span></div>
+                <div class="item" data-qtd="0" onclick="selecionar(this)" data-preco="7"><img src="..\img\download (8).jpeg" alt="">Guaraná R$7,00<span class="qtd">0</span></div>
+                <div class="item" data-qtd="0" onclick="selecionar(this)" data-preco="7"><img src="..\img\download (9).jpeg" alt="">Fanta R$7,00<span class="qtd">0</span></div>
+                <div class="item" data-qtd="0" onclick="selecionar(this)" data-preco="5"><img src="..\img\download (10).jpeg" alt="">Tubaina R$5,00<span class="qtd">0</span></div>
+            </div>
+            <p>Conta</p>
+            <div class="conta">
+                <button class="limpar" id="limpar">Limpar conta</button>
+            </div>
+        </main>
+        <footer>
+            <p>&copy; 2025 Lanchonete. Todos os direitos reservados ao Willian.</p>
+        </footer>
+    </div>
+
+    <script src="../JS/script.js"></script>
+</body>
+</html>
